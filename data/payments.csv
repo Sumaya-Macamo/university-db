@@ -1,0 +1,58 @@
+payment_id,student_id,amount,payment_date,semester,year,method,status
+1,1,350.0,2025-09-18,Winter,2025,bank transfer,paid
+2,1,350.0,2026-03-19,Summer,2026,cash,paid
+3,1,350.0,2026-09-20,Winter,2026,card,paid
+4,2,350.0,2025-09-21,Winter,2025,cash,paid
+5,2,350.0,2026-03-22,Summer,2026,card,paid
+6,2,350.0,2026-09-23,Winter,2026,bank transfer,paid
+7,3,350.0,2025-09-24,Winter,2025,card,paid
+8,3,350.0,2026-03-25,Summer,2026,bank transfer,paid
+9,3,350.0,2026-09-26,Winter,2026,cash,pending
+10,4,350.0,2025-09-15,Winter,2025,bank transfer,paid
+11,4,350.0,2026-03-16,Summer,2026,cash,paid
+12,4,350.0,2026-09-17,Winter,2026,card,paid
+13,5,350.0,2025-09-18,Winter,2025,cash,paid
+14,5,350.0,2026-03-19,Summer,2026,card,paid
+15,5,350.0,2026-09-20,Winter,2026,bank transfer,paid
+16,6,350.0,2026-09-23,Winter,2026,cash,paid
+17,7,350.0,2026-09-26,Winter,2026,card,paid
+18,8,350.0,2025-09-15,Winter,2025,cash,paid
+19,8,350.0,2026-03-16,Summer,2026,card,paid
+20,8,350.0,2026-09-17,Winter,2026,bank transfer,paid
+21,9,350.0,2025-09-18,Winter,2025,card,paid
+22,9,350.0,2026-03-19,Summer,2026,bank transfer,paid
+23,9,350.0,2026-09-20,Winter,2026,cash,paid
+24,10,350.0,2025-09-21,Winter,2025,bank transfer,paid
+25,10,350.0,2026-03-22,Summer,2026,cash,paid
+26,10,350.0,2026-09-23,Winter,2026,card,paid
+27,11,350.0,2025-09-24,Winter,2025,cash,paid
+28,11,350.0,2026-03-25,Summer,2026,card,paid
+29,11,350.0,2026-09-26,Winter,2026,bank transfer,pending
+30,12,350.0,2025-09-15,Winter,2025,card,paid
+31,12,350.0,2026-03-16,Summer,2026,bank transfer,paid
+32,12,350.0,2026-09-17,Winter,2026,cash,paid
+33,13,350.0,2025-09-18,Winter,2025,bank transfer,paid
+34,13,350.0,2026-03-19,Summer,2026,cash,paid
+35,13,350.0,2026-09-20,Winter,2026,card,paid
+36,14,350.0,2025-09-21,Winter,2025,cash,paid
+37,14,350.0,2026-03-22,Summer,2026,card,paid
+38,14,350.0,2026-09-23,Winter,2026,bank transfer,paid
+39,15,350.0,2025-09-24,Winter,2025,card,paid
+40,15,350.0,2026-03-25,Summer,2026,bank transfer,paid
+41,15,350.0,2026-09-26,Winter,2026,card,failed
+42,16,350.0,2025-09-15,Winter,2025,bank transfer,paid
+43,16,350.0,2026-03-16,Summer,2026,cash,paid
+44,16,350.0,2026-09-17,Winter,2026,card,paid
+45,17,350.0,2025-09-18,Winter,2025,cash,paid
+46,17,350.0,2026-03-19,Summer,2026,card,paid
+47,17,350.0,2026-09-20,Winter,2026,bank transfer,pending
+48,18,350.0,2025-09-21,Winter,2025,card,paid
+49,18,350.0,2026-03-22,Summer,2026,bank transfer,paid
+50,18,350.0,2026-09-23,Winter,2026,cash,paid
+51,19,350.0,2025-09-24,Winter,2025,bank transfer,paid
+52,19,350.0,2026-03-25,Summer,2026,cash,paid
+53,19,350.0,2026-09-26,Winter,2026,card,paid
+54,20,350.0,2025-09-15,Winter,2025,cash,paid
+55,20,175.0,2026-03-16,Summer,2026,bank transfer,paid
+56,20,175.0,2026-03-28,Summer,2026,bank transfer,paid
+57,20,350.0,2026-09-17,Winter,2026,bank transfer,paid

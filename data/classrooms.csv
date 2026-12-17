@@ -1,0 +1,8 @@
+room_id,building,room_number,capacity,room_type
+1,Building A,101,120,Lecture Hall
+2,Building A,102,30,Lab
+3,Building B,201,60,Seminar
+4,Building B,202,100,Lecture Hall
+5,Building C,301,80,Lecture Hall
+6,Building C,302,40,Seminar
+7,Building A,103,30,Lab

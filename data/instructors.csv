@@ -1,0 +1,8 @@
+instructor_id,first_name,last_name,email,phone_number,hire_date,department_id
+1,Anna,Schmidt,a.schmidt@uni.edu,+49 30 1001,2015-09-01,1
+2,Lukas,Weber,l.weber@uni.edu,+49 30 1002,2018-03-15,1
+3,Elena,Petrova,e.petrova@uni.edu,+49 30 1003,2019-10-01,1
+4,Maria,Fischer,m.fischer@uni.edu,+49 30 2001,2012-10-01,2
+5,Henrik,Larsen,h.larsen@uni.edu,+49 30 2002,2016-04-01,2
+6,Jonas,Becker,j.becker@uni.edu,+49 30 3001,2020-02-01,3
+7,Sofia,Marino,s.marino@uni.edu,+49 30 3002,2021-09-01,3

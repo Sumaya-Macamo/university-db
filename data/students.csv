@@ -1,0 +1,21 @@
+student_id,first_name,last_name,date_of_birth,gender,email,phone_number,address,enrollment_date,program_id
+1,Ana,Costa,2003-05-14,F,ana.costa@student.edu,+49 151 000001,Berlin,2025-10-01,1
+2,Tomas,Novak,2002-11-02,M,tomas.novak@student.edu,+49 151 000002,Berlin,2025-10-01,1
+3,Priya,Sharma,2003-03-21,F,priya.sharma@student.edu,+49 151 000003,Potsdam,2025-10-01,1
+4,Luca,Rossi,2003-01-30,M,luca.rossi@student.edu,+49 151 000004,Berlin,2025-10-01,1
+5,Amara,Okafor,2002-08-17,F,amara.okafor@student.edu,+49 151 000005,Berlin,2025-10-01,1
+6,Jakub,Kowalski,2004-02-11,M,jakub.kowalski@student.edu,+49 151 000006,Hamburg,2026-10-01,1
+7,Elif,Yilmaz,2004-06-25,F,elif.yilmaz@student.edu,+49 151 000007,Berlin,2026-10-01,1
+8,Sara,Ibrahim,2001-07-23,F,sara.ibrahim@student.edu,+49 151 000008,Potsdam,2025-10-01,2
+9,Daniel,Kim,2000-12-05,M,daniel.kim@student.edu,+49 151 000009,Berlin,2025-10-01,2
+10,Fatima,Haddad,2001-04-19,F,fatima.haddad@student.edu,+49 151 000010,Berlin,2025-10-01,2
+11,Mateo,Garcia,2003-09-08,M,mateo.garcia@student.edu,+49 151 000011,Berlin,2025-10-01,3
+12,Chloe,Dubois,2003-10-30,F,chloe.dubois@student.edu,+49 151 000012,Potsdam,2025-10-01,3
+13,Noah,Berg,2002-05-02,M,noah.berg@student.edu,+49 151 000013,Berlin,2025-10-01,3
+14,Mia,Klein,2002-09-09,F,mia.klein@student.edu,+49 151 000014,Berlin,2025-10-01,4
+15,Omar,Khalid,2003-07-12,M,omar.khalid@student.edu,+49 151 000015,Berlin,2025-10-01,4
+16,Isabela,Santos,2003-02-27,F,isabela.santos@student.edu,+49 151 000016,Hamburg,2025-10-01,4
+17,Liam,OBrien,2002-12-14,M,liam.obrien@student.edu,+49 151 000017,Berlin,2025-10-01,4
+18,Yuki,Tanaka,2001-11-03,F,yuki.tanaka@student.edu,+49 151 000018,Berlin,2025-10-01,5
+19,Hannah,Müller,2000-06-18,F,hannah.mueller@student.edu,+49 151 000019,Potsdam,2025-10-01,6
+20,Ahmed,Mansour,2001-01-09,M,ahmed.mansour@student.edu,+49 151 000020,Berlin,2025-10-01,6

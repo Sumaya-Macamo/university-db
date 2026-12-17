@@ -1,0 +1,12 @@
+course_id,course_name,description,credits,department_id
+1,Programming 1,Introduction to programming with Python,6,1
+2,Databases,Relational model and SQL,6,1
+3,Data Structures,Lists trees graphs and complexity,6,1
+4,Machine Learning,Supervised and unsupervised learning,6,1
+5,Software Engineering,Design testing and teamwork,6,1
+6,Linear Algebra,Vectors matrices and transformations,6,2
+7,Calculus 1,Limits derivatives and integrals,6,2
+8,Statistics,Probability and inference,6,2
+9,Marketing Fundamentals,Introduction to marketing,5,3
+10,Financial Accounting,Bookkeeping and balance sheets,5,3
+11,Organizational Behavior,People and teams in organizations,5,3
