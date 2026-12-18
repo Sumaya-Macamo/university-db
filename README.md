@@ -1,4 +1,4 @@
-<img width="2992" height="2000" alt="image" src="https://github.com/user-attachments/assets/0bd6fb45-bca3-4475-be92-ce114eb7d243" /># University Management System (SQL)
+# University Management System (SQL)
 
 Relational database for students, instructors, courses, course offerings, enrollments and payments, built in MySQL.
 
